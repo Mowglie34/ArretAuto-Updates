@@ -1,72 +1,48 @@
-# Arrêt Auto — Mises à jour
+# Arrêt Auto
 
-## 🧠 Description
+**Éteint votre PC tout seul, à l’heure que vous choisissez.** Gratuit, en français, pour Windows 10 et 11 (64 bits).
 
-**Arrêt Auto** est un utilitaire simple et moderne permettant de programmer l’arrêt automatique de votre PC sous Windows, avec une interface sombre et un compte à rebours bien visible.
+## 📥 [Télécharger Arrêt Auto](https://github.com/Mowglie34/ArretAuto-Updates/releases/latest/download/setup_arret_auto.exe)
 
-Vous définissez un délai (en minutes), et le système s’arrête automatiquement à l’heure indiquée.  
-Un mini-compteur flottant (optionnel) et une icône dans la zone de notification vous permettent de :
-- Vérifier le temps restant
-- Réafficher la fenêtre principale
-- Prolonger ou annuler l’arrêt
-- Quitter l’application
+1. Cliquez sur le lien ci-dessus, puis ouvrez le fichier téléchargé, `setup_arret_auto.exe`.
+2. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur **Informations complémentaires**, puis sur **Exécuter quand même**. Ce message apparaît parce que l’application n’a pas de signature payante.
+3. Répondez **Oui** à Windows, acceptez la licence, puis cliquez sur **Suivant** jusqu’à la fin.
 
 ---
 
 ## 🛠️ Utilisation
 
-1. Lancez **Arrêt Auto**
-2. Entrez une durée au format `heures:minutes:secondes` (les `:` sont fixes), ou cliquez sur les boutons rapides (`5 min` / `10 min` / `30 min` / `1 h` / `1 h 30` / `2 h`) — les valeurs s’additionnent  
-   (`↺` remet le champ à `00:00:00`)
-3. Cliquez sur **✅ Programmer l’arrêt** (ou appuyez sur Entrée)
-4. Un compte à rebours et une barre de progression s’affichent  
-   → À 5 minutes de l’extinction, le statut passe en orange
-5. Vous pouvez annuler à tout moment via :
-   - Le bouton **❌ Annuler l’arrêt**
-   - Le mini-compteur flottant
-   - Le menu de l’icône dans la zone de notification
+1. Choisissez le temps : cliquez sur les heures, les minutes ou les secondes et tapez le nombre, ou utilisez les boutons (`+ 5 min`, `+ 10 min`, `+ 30 min`, `+ 1 h`, `+ 1 h 30`, `+ 2 h`), qui s’additionnent. L’heure d’extinction s’affiche tout de suite.
+2. Cliquez sur **Programmer l’arrêt**, ou appuyez sur Entrée.
+3. Pendant le compte à rebours, les boutons **−** et **+** changent l’heure d’arrêt dès le clic.
+4. **Annuler l’arrêt** est disponible à tout moment : dans la fenêtre, dans le mini-compteur et dans le menu de l’icône près de l’horloge.
 
-> **Note** : Dans la dernière minute, Windows affiche sa propre fenêtre native d’arrêt.  
-> Si l’application est fermée de force plus d’une minute avant l’échéance, l’arrêt n’aura pas lieu.
+> ⚠️ L’arrêt est forcé : les programmes ouverts sont fermés sans rien demander. Enregistrez votre travail avant. À 5 minutes de la fin, le compteur passe à l’orange.
 
----
+Dans la dernière minute, Windows affiche sa propre fenêtre d’arrêt. Si l’application est fermée de force avant cette dernière minute, l’arrêt n’a pas lieu.
 
-## 💡 Mini-compteur flottant
+## 💡 Mini-compteur
 
-- Activable/désactivable depuis la fenêtre principale (réglage mémorisé)
-- Reste visible même si la fenêtre principale est fermée
-- Déplaçable librement
-- Actions disponibles : +5 / +15 / +30 min, Annuler, Réafficher la fenêtre, Masquer
+Quand vous fermez la fenêtre pendant un compte à rebours, l’application se range près de l’horloge et l’arrêt continue. Un mini-compteur s’affiche (vous pouvez le désactiver) : déplacez-le où vous voulez, il garde sa place. Il permet d’ajouter ou d’enlever du temps, d’annuler et de rouvrir la fenêtre.
 
----
+## 😴 Mise en veille
 
-## 🔄 Mises à jour automatiques
+La veille automatique est bloquée pendant le compte à rebours. Si vous mettez vous-même le PC en veille et que l’heure passe, l’arrêt est annulé au réveil.
 
-L’application vérifie automatiquement au démarrage si une nouvelle version est disponible (silencieusement si vous êtes à jour).
+## 🔄 Mises à jour
 
-- Bouton **🔄 Mises à jour** dans l’aide pour forcer une vérification
-- Les notes de version s’affichent en cas de mise à jour
-- Le fichier est vérifié (SHA256) avant installation
-- Impossible d’installer une mise à jour pendant qu’un arrêt est en cours
+Quand une nouvelle version existe, l’application la propose au démarrage. Suivez les boutons, répondez **Oui** à Windows, et elle se rouvre toute seule. Le fichier est vérifié (SHA-256) avant l’installation.
 
----
+Si la mise à jour ne se fait pas, téléchargez l’installateur en haut de cette page et lancez-le : il remplace l’ancienne version et garde vos réglages.
 
 ## 🗑️ Désinstallation
 
-1. Panneau de configuration → Applications  
-2. Ou raccourci **🗑️ Désinstaller Arrêt Auto** dans le menu Démarrer  
-3. Ou lancez `unins000.exe` dans le dossier d’installation
-
----
+Paramètres de Windows → Applications → Arrêt Auto → Désinstaller.
 
 ## 🔒 Confidentialité
 
-Aucune donnée personnelle n’est collectée.  
-L’application se connecte uniquement à GitHub au démarrage pour vérifier les mises à jour (aucune information n’est transmise).  
-Le reste du fonctionnement ne nécessite pas de connexion internet.
+Aucune donnée personnelle n’est collectée. L’application se connecte seulement à GitHub, au démarrage, pour vérifier les mises à jour.
 
 ---
 
-## 📥 Télécharger la dernière version
-
-👉 **[Télécharger Arrêt Auto](https://github.com/Mowglie34/ArretAuto-Updates/releases/latest)**
+[Toutes les versions et leurs nouveautés](https://github.com/Mowglie34/ArretAuto-Updates/releases)
